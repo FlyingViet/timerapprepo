@@ -20,7 +20,7 @@ export default class CountdownV2 extends Component {
             confirmButtonText: 'OK',
             timer: 2000,
             imageUrl: 'https://i.imgur.com/acowcCb.png',
-            onOpen: () => {
+            didOpen: () => {
                 var sound = new Audio(ding);
                 sound.play();
             }
